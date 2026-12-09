@@ -1,0 +1,901 @@
+order_id,order_date,region,product_category,customer_segment,quantity,revenue
+ORD-00205,2024-01-01,North,Electronics,Consumer,1,86.06
+ORD-00656,2024-01-01,West,Apparel,Consumer,1,15.29
+ORD-00812,2024-01-02,North,Electronics,Corporate,6,409.12
+ORD-00666,2024-01-02,East,Electronics,Consumer,3,246.6
+ORD-00180,2024-01-02,East,Office Supplies,Small Business,1,13.75
+ORD-00048,2024-01-03,East,Office Supplies,Corporate,4,45.21
+ORD-00550,2024-01-03,South,Furniture,Corporate,6,718.61
+ORD-00785,2024-01-03,West,Electronics,Small Business,1,59.44
+ORD-00304,2024-01-05,East,Electronics,Small Business,7,442.57
+ORD-00474,2024-01-06,South,Electronics,Corporate,2,126.8
+ORD-00525,2024-01-06,West,Electronics,Consumer,5,345.92
+ORD-00641,2024-01-06,East,Office Supplies,Consumer,4,57.5
+ORD-00084,2024-01-07,West,Furniture,Consumer,2,263.27
+ORD-00487,2024-01-07,South,Apparel,Consumer,3,47.52
+ORD-00893,2024-01-07,East,Apparel,Corporate,1,15.68
+ORD-00853,2024-01-08,South,Office Supplies,Small Business,6,85.73
+ORD-00166,2024-01-08,West,Electronics,Corporate,3,198.12
+ORD-00840,2024-01-08,West,Electronics,Consumer,4,360.9
+ORD-00100,2024-01-09,North,Electronics,Corporate,5,340.09
+ORD-00032,2024-01-10,South,Apparel,Consumer,3,57.97
+ORD-00261,2024-01-11,South,Electronics,Consumer,7,539.15
+ORD-00485,2024-01-12,South,Office Supplies,Consumer,5,66.39
+ORD-00314,2024-01-12,South,Office Supplies,Consumer,4,48.24
+ORD-00197,2024-01-12,South,Apparel,Consumer,6,136.14
+ORD-00111,2024-01-12,South,Furniture,Corporate,2,223.22
+ORD-00871,2024-01-13,South,Electronics,Consumer,7,499.86
+ORD-00637,2024-01-14,West,Furniture,Consumer,4,559.92
+ORD-00172,2024-01-15,East,Apparel,Consumer,4,81.81
+ORD-00238,2024-01-15,North,Electronics,Consumer,7,435.86
+ORD-00726,2024-01-15,West,Furniture,Consumer,3,319.65
+ORD-00407,2024-01-15,South,Electronics,Consumer,4,287.88
+ORD-00385,2024-01-15,East,Electronics,Corporate,4,262.57
+ORD-00258,2024-01-16,North,Apparel,Consumer,5,91.08
+ORD-00125,2024-01-16,West,Office Supplies,Consumer,3,44.9
+ORD-00890,2024-01-16,West,Office Supplies,Consumer,1,14.61
+ORD-00277,2024-01-16,East,Electronics,Corporate,4,312.69
+ORD-00710,2024-01-17,North,Electronics,Corporate,3,247.61
+ORD-00296,2024-01-17,East,Furniture,Consumer,2,278.85
+ORD-00617,2024-01-17,East,Electronics,Consumer,1,58.16
+ORD-00170,2024-01-18,South,Apparel,Consumer,2,31.61
+ORD-00825,2024-01-18,West,Apparel,Consumer,4,83.28
+ORD-00098,2024-01-19,North,Office Supplies,Corporate,6,85.24
+ORD-00501,2024-01-19,West,Apparel,Corporate,7,149.3
+ORD-00813,2024-01-19,West,Electronics,Corporate,6,446.31
+ORD-00422,2024-01-19,South,Apparel,Small Business,1,23.01
+ORD-00624,2024-01-19,East,Apparel,Small Business,1,16.35
+ORD-00789,2024-01-21,East,Furniture,Corporate,5,542.21
+ORD-00256,2024-01-21,South,Office Supplies,Consumer,7,88.33
+ORD-00061,2024-01-22,East,Office Supplies,Consumer,2,30.36
+ORD-00356,2024-01-23,South,Office Supplies,Consumer,4,52.64
+ORD-00115,2024-01-23,East,Furniture,Consumer,5,748.8
+ORD-00444,2024-01-24,South,Office Supplies,Corporate,4,66.46
+ORD-00319,2024-01-25,East,Office Supplies,Small Business,6,61.58
+ORD-00763,2024-01-25,South,Electronics,Small Business,3,239.9
+ORD-00049,2024-01-25,East,Apparel,Consumer,7,165.95
+ORD-00602,2024-01-26,West,Furniture,Consumer,7,1040.81
+ORD-00864,2024-01-26,East,Office Supplies,Consumer,3,38.68
+ORD-00245,2024-01-26,East,Office Supplies,Small Business,6,84.36
+ORD-00160,2024-01-27,East,Electronics,Corporate,6,417.71
+ORD-00505,2024-01-27,West,Apparel,Small Business,1,20.47
+ORD-00600,2024-01-28,North,Office Supplies,Consumer,6,94.9
+ORD-00260,2024-01-29,North,Furniture,Consumer,7,782.33
+ORD-00770,2024-01-29,South,Office Supplies,Corporate,7,97.65
+ORD-00523,2024-01-31,North,Electronics,Small Business,5,346.45
+ORD-00647,2024-01-31,East,Furniture,Consumer,6,620.14
+ORD-00176,2024-01-31,North,Apparel,Consumer,3,55.47
+ORD-00824,2024-01-31,North,Office Supplies,Consumer,6,77.32
+ORD-00363,2024-01-31,South,Furniture,Corporate,6,861.1
+ORD-00008,2024-01-31,North,Electronics,Consumer,5,360.27
+ORD-00711,2024-01-31,East,Office Supplies,Small Business,6,72.66
+ORD-00830,2024-01-31,South,Electronics,Consumer,7,529.51
+ORD-00608,2024-02-01,West,Office Supplies,Corporate,5,70.61
+ORD-00392,2024-02-02,South,Apparel,Consumer,3,53.11
+ORD-00563,2024-02-02,South,Apparel,Small Business,3,62.78
+ORD-00228,2024-02-02,West,Furniture,Consumer,1,134.0
+ORD-00818,2024-02-03,North,Electronics,Corporate,5,405.58
+ORD-00241,2024-02-03,South,Furniture,Corporate,2,288.31
+ORD-00123,2024-02-04,East,Apparel,Consumer,1,21.57
+ORD-00736,2024-02-04,West,Electronics,Small Business,2,135.66
+ORD-00794,2024-02-05,North,Electronics,Consumer,4,246.58
+ORD-00448,2024-02-06,South,Office Supplies,Small Business,4,65.7
+ORD-00899,2024-02-07,North,Apparel,Consumer,5,95.06
+ORD-00210,2024-02-07,West,Apparel,Consumer,7,115.3
+ORD-00483,2024-02-07,South,Furniture,Small Business,6,646.38
+ORD-00346,2024-02-08,East,Furniture,Corporate,4,408.8
+ORD-00722,2024-02-08,East,Furniture,Consumer,5,562.48
+ORD-00195,2024-02-08,West,Furniture,Corporate,4,423.79
+ORD-00691,2024-02-09,North,Electronics,Consumer,6,366.74
+ORD-00420,2024-02-10,South,Apparel,Consumer,3,63.85
+ORD-00278,2024-02-11,North,Apparel,Small Business,4,78.4
+ORD-00806,2024-02-11,North,Furniture,Corporate,1,106.78
+ORD-00673,2024-02-11,West,Electronics,Small Business,7,433.93
+ORD-00576,2024-02-11,North,Furniture,Corporate,2,256.49
+ORD-00831,2024-02-12,West,Furniture,Consumer,1,139.59
+ORD-00455,2024-02-12,West,Office Supplies,Small Business,3,39.04
+ORD-00868,2024-02-12,South,Apparel,Consumer,3,52.16
+ORD-00097,2024-02-12,South,Furniture,Corporate,5,592.27
+ORD-00479,2024-02-13,West,Electronics,Consumer,7,490.93
+ORD-00686,2024-02-13,North,Apparel,Corporate,3,47.0
+ORD-00715,2024-02-13,West,Furniture,Consumer,4,615.35
+ORD-00651,2024-02-13,North,Electronics,Consumer,3,253.58
+ORD-00076,2024-02-13,North,Office Supplies,Corporate,6,84.28
+ORD-00734,2024-02-14,West,Electronics,Corporate,1,63.07
+ORD-00020,2024-02-14,North,Apparel,Corporate,1,21.41
+ORD-00667,2024-02-14,East,Apparel,Small Business,2,45.52
+ORD-00213,2024-02-15,West,Office Supplies,Consumer,2,28.83
+ORD-00877,2024-02-15,South,Office Supplies,Consumer,6,80.27
+ORD-00082,2024-02-15,South,Electronics,Small Business,3,225.32
+ORD-00515,2024-02-16,South,Electronics,Consumer,2,154.9
+ORD-00042,2024-02-16,North,Electronics,Consumer,1,65.48
+ORD-00755,2024-02-17,East,Apparel,Small Business,6,110.43
+ORD-00766,2024-02-17,North,Electronics,Small Business,5,420.38
+ORD-00208,2024-02-17,South,Office Supplies,Consumer,2,33.2
+ORD-00896,2024-02-17,East,Furniture,Small Business,4,449.32
+ORD-00052,2024-02-17,North,Electronics,Corporate,2,111.41
+ORD-00300,2024-02-18,South,Furniture,Corporate,4,458.81
+ORD-00361,2024-02-18,West,Electronics,Consumer,6,533.03
+ORD-00274,2024-02-18,West,Office Supplies,Corporate,6,88.8
+ORD-00102,2024-02-19,West,Office Supplies,Corporate,2,29.06
+ORD-00451,2024-02-19,West,Apparel,Small Business,6,143.98
+ORD-00275,2024-02-19,East,Furniture,Consumer,6,871.13
+ORD-00267,2024-02-20,West,Office Supplies,Corporate,2,22.48
+ORD-00548,2024-02-20,East,Electronics,Small Business,5,302.64
+ORD-00630,2024-02-21,North,Furniture,Small Business,6,707.04
+ORD-00079,2024-02-21,West,Furniture,Consumer,3,449.99
+ORD-00375,2024-02-21,South,Electronics,Small Business,3,269.51
+ORD-00514,2024-02-22,North,Furniture,Small Business,1,138.55
+ORD-00254,2024-02-23,East,Electronics,Consumer,1,68.81
+ORD-00239,2024-02-24,South,Electronics,Consumer,5,414.4
+ORD-00450,2024-02-24,East,Office Supplies,Consumer,2,27.45
+ORD-00077,2024-02-24,North,Electronics,Consumer,6,490.5
+ORD-00035,2024-02-24,South,Office Supplies,Corporate,7,95.6
+ORD-00536,2024-02-24,East,Office Supplies,Consumer,4,57.93
+ORD-00269,2024-02-25,South,Furniture,Consumer,2,208.8
+ORD-00493,2024-02-25,North,Electronics,Consumer,4,364.0
+ORD-00280,2024-02-25,West,Office Supplies,Consumer,1,16.3
+ORD-00719,2024-02-25,East,Furniture,Small Business,3,421.47
+ORD-00778,2024-02-26,South,Electronics,Corporate,3,200.29
+ORD-00342,2024-02-26,East,Office Supplies,Small Business,4,61.65
+ORD-00586,2024-02-26,West,Apparel,Consumer,3,51.57
+ORD-00146,2024-02-26,South,Furniture,Small Business,1,100.65
+ORD-00738,2024-02-27,West,Furniture,Small Business,2,212.74
+ORD-00383,2024-02-27,East,Electronics,Corporate,5,394.09
+ORD-00735,2024-02-27,South,Electronics,Consumer,4,237.62
+ORD-00454,2024-02-27,East,Furniture,Consumer,1,130.37
+ORD-00556,2024-02-28,North,Electronics,Small Business,7,464.61
+ORD-00542,2024-02-28,East,Apparel,Consumer,3,71.91
+ORD-00360,2024-02-29,East,Apparel,Small Business,3,72.43
+ORD-00459,2024-03-01,North,Furniture,Corporate,7,999.13
+ORD-00732,2024-03-01,West,Furniture,Small Business,4,507.98
+ORD-00368,2024-03-01,South,Office Supplies,Corporate,7,90.28
+ORD-00598,2024-03-02,North,Electronics,Consumer,1,65.15
+ORD-00848,2024-03-02,West,Apparel,Consumer,6,96.39
+ORD-00217,2024-03-02,West,Furniture,Consumer,7,982.63
+ORD-00495,2024-03-03,East,Furniture,Corporate,3,311.01
+ORD-00078,2024-03-03,West,Electronics,Consumer,3,222.84
+ORD-00284,2024-03-05,North,Apparel,Consumer,2,46.06
+ORD-00613,2024-03-06,South,Electronics,Consumer,7,617.05
+ORD-00271,2024-03-07,East,Furniture,Consumer,3,397.08
+ORD-00765,2024-03-07,North,Apparel,Small Business,3,52.75
+ORD-00333,2024-03-07,West,Office Supplies,Small Business,7,81.45
+ORD-00646,2024-03-07,North,Apparel,Small Business,1,15.19
+ORD-00091,2024-03-07,East,Furniture,Small Business,3,446.58
+ORD-00350,2024-03-08,East,Electronics,Small Business,2,177.31
+ORD-00747,2024-03-08,North,Apparel,Corporate,1,25.0
+ORD-00159,2024-03-09,North,Office Supplies,Small Business,4,44.69
+ORD-00086,2024-03-10,South,Electronics,Small Business,7,520.43
+ORD-00171,2024-03-10,North,Electronics,Consumer,3,201.34
+ORD-00649,2024-03-10,North,Furniture,Small Business,1,97.42
+ORD-00129,2024-03-10,South,Furniture,Corporate,2,255.46
+ORD-00566,2024-03-10,North,Electronics,Corporate,5,369.79
+ORD-00635,2024-03-11,North,Apparel,Consumer,5,96.34
+ORD-00610,2024-03-11,West,Furniture,Corporate,6,778.18
+ORD-00860,2024-03-12,East,Electronics,Corporate,7,596.71
+ORD-00777,2024-03-12,East,Furniture,Consumer,2,204.33
+ORD-00790,2024-03-13,West,Apparel,Consumer,2,34.05
+ORD-00604,2024-03-13,East,Apparel,Consumer,4,85.97
+ORD-00498,2024-03-15,North,Apparel,Consumer,3,64.04
+ORD-00583,2024-03-15,West,Furniture,Small Business,3,384.38
+ORD-00748,2024-03-15,South,Apparel,Small Business,2,36.24
+ORD-00234,2024-03-15,North,Electronics,Corporate,7,447.1
+ORD-00826,2024-03-15,North,Office Supplies,Corporate,7,83.18
+ORD-00103,2024-03-15,North,Apparel,Consumer,4,64.4
+ORD-00480,2024-03-16,East,Electronics,Small Business,6,472.97
+ORD-00380,2024-03-16,South,Apparel,Small Business,4,70.17
+ORD-00373,2024-03-16,East,Electronics,Consumer,3,261.72
+ORD-00243,2024-03-17,South,Furniture,Corporate,7,1053.07
+ORD-00410,2024-03-17,West,Office Supplies,Corporate,6,80.06
+ORD-00849,2024-03-17,South,Apparel,Consumer,7,168.43
+ORD-00828,2024-03-18,East,Office Supplies,Small Business,3,30.93
+ORD-00003,2024-03-18,North,Apparel,Consumer,5,94.52
+ORD-00094,2024-03-19,North,Apparel,Small Business,1,21.24
+ORD-00476,2024-03-20,West,Electronics,Consumer,1,78.75
+ORD-00546,2024-03-20,North,Electronics,Consumer,2,171.08
+ORD-00473,2024-03-21,East,Office Supplies,Corporate,7,114.42
+ORD-00337,2024-03-22,East,Office Supplies,Corporate,3,32.31
+ORD-00194,2024-03-22,South,Electronics,Consumer,6,332.92
+ORD-00425,2024-03-22,East,Electronics,Small Business,3,176.45
+ORD-00096,2024-03-22,West,Electronics,Consumer,1,66.27
+ORD-00670,2024-03-23,South,Furniture,Consumer,5,703.65
+ORD-00039,2024-03-23,East,Electronics,Consumer,5,333.79
+ORD-00524,2024-03-23,West,Office Supplies,Corporate,7,93.11
+ORD-00432,2024-03-24,West,Office Supplies,Consumer,4,61.21
+ORD-00268,2024-03-24,South,Electronics,Consumer,7,479.03
+ORD-00870,2024-03-24,North,Office Supplies,Consumer,1,12.56
+ORD-00690,2024-03-24,East,Office Supplies,Consumer,2,30.18
+ORD-00581,2024-03-24,South,Electronics,Corporate,2,144.0
+ORD-00513,2024-03-26,North,Furniture,Corporate,6,910.49
+ORD-00235,2024-03-26,North,Apparel,Corporate,6,120.13
+ORD-00775,2024-03-27,South,Electronics,Small Business,2,126.41
+ORD-00231,2024-03-27,South,Furniture,Corporate,1,118.99
+ORD-00531,2024-03-27,West,Office Supplies,Small Business,5,51.76
+ORD-00112,2024-03-28,West,Furniture,Consumer,1,158.17
+ORD-00811,2024-03-28,North,Apparel,Small Business,1,17.16
+ORD-00196,2024-03-28,North,Furniture,Consumer,2,262.98
+ORD-00888,2024-03-28,East,Apparel,Consumer,4,87.32
+ORD-00414,2024-03-29,North,Apparel,Consumer,7,112.45
+ORD-00282,2024-03-29,East,Apparel,Small Business,6,121.62
+ORD-00328,2024-03-30,East,Electronics,Corporate,4,349.4
+ORD-00585,2024-03-31,West,Office Supplies,Consumer,6,61.14
+ORD-00443,2024-03-31,South,Office Supplies,Consumer,2,31.75
+ORD-00756,2024-04-01,East,Furniture,Small Business,6,720.49
+ORD-00157,2024-04-02,East,Electronics,Corporate,7,581.87
+ORD-00668,2024-04-02,North,Furniture,Small Business,6,652.01
+ORD-00148,2024-04-02,East,Office Supplies,Consumer,6,85.09
+ORD-00053,2024-04-02,South,Apparel,Consumer,7,106.75
+ORD-00117,2024-04-03,East,Furniture,Consumer,2,204.11
+ORD-00253,2024-04-03,West,Office Supplies,Consumer,5,61.45
+ORD-00636,2024-04-04,East,Furniture,Consumer,5,648.15
+ORD-00753,2024-04-05,South,Electronics,Small Business,4,237.18
+ORD-00174,2024-04-05,West,Electronics,Corporate,6,521.13
+ORD-00468,2024-04-05,West,Office Supplies,Small Business,4,63.98
+ORD-00671,2024-04-05,West,Electronics,Consumer,6,486.84
+ORD-00318,2024-04-06,North,Furniture,Small Business,3,379.89
+ORD-00381,2024-04-06,South,Furniture,Consumer,6,725.05
+ORD-00865,2024-04-06,West,Office Supplies,Corporate,3,47.96
+ORD-00332,2024-04-07,South,Electronics,Consumer,4,221.91
+ORD-00595,2024-04-08,South,Apparel,Consumer,7,156.89
+ORD-00571,2024-04-08,South,Apparel,Small Business,6,97.51
+ORD-00397,2024-04-08,West,Electronics,Consumer,4,284.05
+ORD-00252,2024-04-09,West,Furniture,Corporate,4,569.08
+ORD-00694,2024-04-10,North,Apparel,Corporate,7,134.44
+ORD-00619,2024-04-10,West,Furniture,Consumer,2,257.23
+ORD-00809,2024-04-12,North,Apparel,Corporate,5,93.37
+ORD-00006,2024-04-12,West,Electronics,Corporate,5,453.72
+ORD-00733,2024-04-13,East,Apparel,Consumer,1,17.9
+ORD-00712,2024-04-15,East,Electronics,Consumer,3,254.57
+ORD-00306,2024-04-15,South,Electronics,Consumer,1,67.64
+ORD-00703,2024-04-15,South,Apparel,Consumer,1,15.3
+ORD-00224,2024-04-17,East,Furniture,Consumer,2,270.67
+ORD-00758,2024-04-17,North,Electronics,Small Business,2,156.67
+ORD-00372,2024-04-18,West,Apparel,Consumer,2,42.29
+ORD-00538,2024-04-18,North,Apparel,Corporate,3,72.37
+ORD-00750,2024-04-18,South,Furniture,Consumer,5,629.74
+ORD-00803,2024-04-19,West,Office Supplies,Corporate,5,67.4
+ORD-00167,2024-04-19,West,Furniture,Corporate,6,615.04
+ORD-00676,2024-04-20,West,Electronics,Consumer,2,127.54
+ORD-00521,2024-04-21,North,Furniture,Corporate,6,672.12
+ORD-00795,2024-04-23,West,Apparel,Consumer,3,50.58
+ORD-00823,2024-04-23,North,Apparel,Small Business,2,38.06
+ORD-00705,2024-04-24,East,Electronics,Corporate,7,401.61
+ORD-00022,2024-04-24,East,Electronics,Corporate,5,390.39
+ORD-00330,2024-04-25,North,Electronics,Small Business,6,378.39
+ORD-00311,2024-04-25,West,Electronics,Corporate,7,554.39
+ORD-00852,2024-04-25,West,Electronics,Corporate,6,410.25
+ORD-00412,2024-04-25,North,Furniture,Corporate,5,700.07
+ORD-00616,2024-04-26,North,Electronics,Small Business,3,240.74
+ORD-00885,2024-04-26,South,Apparel,Consumer,4,97.99
+ORD-00767,2024-04-26,North,Office Supplies,Consumer,7,85.63
+ORD-00664,2024-04-27,West,Office Supplies,Consumer,5,64.67
+ORD-00181,2024-04-27,West,Apparel,Consumer,1,22.57
+ORD-00276,2024-04-27,West,Electronics,Consumer,4,282.71
+ORD-00204,2024-04-27,South,Electronics,Corporate,5,369.62
+ORD-00424,2024-04-27,West,Electronics,Corporate,3,257.75
+ORD-00310,2024-04-28,North,Furniture,Corporate,2,268.55
+ORD-00659,2024-04-28,North,Office Supplies,Corporate,2,22.53
+ORD-00801,2024-04-28,East,Office Supplies,Consumer,4,51.88
+ORD-00464,2024-04-29,North,Electronics,Consumer,7,614.09
+ORD-00317,2024-04-30,South,Office Supplies,Corporate,2,24.84
+ORD-00633,2024-04-30,South,Office Supplies,Corporate,4,46.3
+ORD-00819,2024-04-30,North,Furniture,Consumer,1,97.92
+ORD-00070,2024-04-30,North,Electronics,Consumer,3,180.89
+ORD-00164,2024-05-01,West,Office Supplies,Small Business,1,16.47
+ORD-00805,2024-05-01,West,Furniture,Consumer,5,512.26
+ORD-00693,2024-05-02,East,Apparel,Consumer,6,133.97
+ORD-00184,2024-05-02,North,Furniture,Consumer,5,511.81
+ORD-00071,2024-05-02,East,Electronics,Consumer,7,623.57
+ORD-00547,2024-05-02,South,Furniture,Consumer,5,738.16
+ORD-00621,2024-05-02,North,Furniture,Consumer,6,927.96
+ORD-00701,2024-05-03,North,Office Supplies,Corporate,1,13.41
+ORD-00720,2024-05-03,North,Office Supplies,Small Business,6,84.18
+ORD-00631,2024-05-03,East,Office Supplies,Corporate,6,88.22
+ORD-00815,2024-05-03,East,Apparel,Consumer,2,38.71
+ORD-00218,2024-05-03,North,Apparel,Corporate,4,65.44
+ORD-00520,2024-05-03,East,Electronics,Corporate,7,481.87
+ORD-00106,2024-05-04,North,Electronics,Corporate,4,264.33
+ORD-00822,2024-05-04,East,Furniture,Consumer,2,224.12
+ORD-00105,2024-05-05,South,Furniture,Consumer,1,110.18
+ORD-00898,2024-05-05,East,Electronics,Corporate,1,75.69
+ORD-00354,2024-05-05,North,Electronics,Small Business,5,307.53
+ORD-00784,2024-05-06,South,Apparel,Consumer,4,82.31
+ORD-00110,2024-05-06,South,Furniture,Small Business,1,123.15
+ORD-00702,2024-05-06,South,Furniture,Corporate,6,939.89
+ORD-00596,2024-05-06,East,Apparel,Consumer,6,144.03
+ORD-00696,2024-05-06,North,Furniture,Consumer,5,774.0
+ORD-00891,2024-05-07,South,Office Supplies,Corporate,1,12.33
+ORD-00108,2024-05-07,West,Electronics,Consumer,4,268.06
+ORD-00709,2024-05-07,North,Apparel,Consumer,3,69.24
+ORD-00427,2024-05-07,East,Apparel,Consumer,6,105.92
+ORD-00457,2024-05-07,West,Apparel,Corporate,6,99.27
+ORD-00582,2024-05-08,West,Electronics,Consumer,1,86.67
+ORD-00873,2024-05-08,South,Office Supplies,Corporate,5,53.26
+ORD-00349,2024-05-08,East,Furniture,Corporate,1,123.34
+ORD-00285,2024-05-08,East,Office Supplies,Small Business,5,68.12
+ORD-00335,2024-05-09,West,Furniture,Corporate,4,499.71
+ORD-00095,2024-05-09,South,Furniture,Consumer,6,824.09
+ORD-00413,2024-05-10,West,Apparel,Small Business,6,116.02
+ORD-00776,2024-05-10,West,Office Supplies,Consumer,4,57.5
+ORD-00382,2024-05-10,East,Furniture,Corporate,1,127.3
+ORD-00685,2024-05-11,East,Apparel,Consumer,2,48.78
+ORD-00611,2024-05-11,East,Furniture,Consumer,5,640.72
+ORD-00861,2024-05-11,South,Office Supplies,Small Business,1,10.98
+ORD-00019,2024-05-12,South,Furniture,Consumer,6,764.55
+ORD-00677,2024-05-12,East,Apparel,Consumer,5,124.26
+ORD-00007,2024-05-13,South,Apparel,Consumer,5,85.0
+ORD-00557,2024-05-13,South,Electronics,Corporate,2,113.11
+ORD-00093,2024-05-13,East,Apparel,Consumer,3,56.7
+ORD-00151,2024-05-13,North,Office Supplies,Corporate,7,89.23
+ORD-00836,2024-05-13,South,Furniture,Small Business,2,270.23
+ORD-00325,2024-05-13,East,Furniture,Small Business,6,834.16
+ORD-00137,2024-05-14,South,Furniture,Small Business,7,796.91
+ORD-00552,2024-05-14,East,Electronics,Small Business,6,365.67
+ORD-00518,2024-05-14,West,Office Supplies,Consumer,2,31.16
+ORD-00614,2024-05-14,South,Furniture,Corporate,6,708.75
+ORD-00216,2024-05-16,South,Apparel,Consumer,2,36.6
+ORD-00089,2024-05-16,South,Apparel,Corporate,2,32.8
+ORD-00634,2024-05-17,South,Electronics,Consumer,6,517.74
+ORD-00708,2024-05-17,East,Electronics,Small Business,1,64.95
+ORD-00054,2024-05-17,East,Office Supplies,Small Business,2,31.36
+ORD-00462,2024-05-18,West,Electronics,Corporate,1,70.47
+ORD-00429,2024-05-20,South,Electronics,Consumer,6,424.58
+ORD-00601,2024-05-20,East,Furniture,Consumer,6,852.47
+ORD-00663,2024-05-20,East,Electronics,Consumer,2,145.38
+ORD-00062,2024-05-21,West,Furniture,Consumer,5,508.91
+ORD-00497,2024-05-21,North,Electronics,Corporate,4,329.91
+ORD-00430,2024-05-22,West,Furniture,Consumer,7,828.06
+ORD-00628,2024-05-23,West,Apparel,Small Business,2,39.87
+ORD-00897,2024-05-23,South,Electronics,Consumer,2,160.23
+ORD-00088,2024-05-24,North,Furniture,Consumer,1,136.37
+ORD-00706,2024-05-24,North,Electronics,Small Business,7,396.15
+ORD-00066,2024-05-24,South,Furniture,Consumer,6,918.33
+ORD-00787,2024-05-24,West,Furniture,Consumer,6,638.36
+ORD-00553,2024-05-25,West,Furniture,Small Business,1,113.18
+ORD-00002,2024-05-25,South,Electronics,Consumer,1,91.42
+ORD-00615,2024-05-25,North,Apparel,Consumer,4,86.45
+ORD-00143,2024-05-27,North,Furniture,Consumer,6,818.09
+ORD-00232,2024-05-27,West,Furniture,Consumer,1,100.88
+ORD-00331,2024-05-28,South,Electronics,Consumer,5,374.75
+ORD-00371,2024-05-28,North,Electronics,Small Business,7,453.02
+ORD-00882,2024-05-29,East,Electronics,Corporate,2,110.86
+ORD-00126,2024-05-29,East,Furniture,Consumer,1,112.0
+ORD-00491,2024-05-29,West,Electronics,Consumer,4,319.19
+ORD-00262,2024-05-29,East,Office Supplies,Consumer,6,69.98
+ORD-00574,2024-05-31,North,Electronics,Corporate,4,236.07
+ORD-00471,2024-05-31,East,Furniture,Consumer,2,225.52
+ORD-00201,2024-06-01,South,Apparel,Consumer,1,22.18
+ORD-00741,2024-06-01,North,Office Supplies,Consumer,7,102.29
+ORD-00539,2024-06-01,West,Electronics,Corporate,2,380.11
+ORD-00878,2024-06-03,West,Office Supplies,Corporate,5,58.04
+ORD-00847,2024-06-03,South,Furniture,Corporate,6,785.02
+ORD-00869,2024-06-03,South,Electronics,Consumer,1,227.23
+ORD-00366,2024-06-03,West,Furniture,Consumer,7,752.6
+ORD-00504,2024-06-04,North,Electronics,Consumer,4,817.22
+ORD-00439,2024-06-05,East,Office Supplies,Small Business,2,31.96
+ORD-00494,2024-06-05,North,Electronics,Small Business,5,803.7
+ORD-00107,2024-06-06,East,Furniture,Consumer,7,707.65
+ORD-00467,2024-06-06,North,Office Supplies,Consumer,5,81.59
+ORD-00838,2024-06-06,East,Office Supplies,Consumer,4,51.45
+ORD-00874,2024-06-06,South,Furniture,Small Business,1,105.03
+ORD-00441,2024-06-09,South,Office Supplies,Consumer,6,61.61
+ORD-00760,2024-06-09,North,Furniture,Corporate,5,487.09
+ORD-00783,2024-06-10,South,Office Supplies,Consumer,7,95.74
+ORD-00259,2024-06-11,North,Furniture,Consumer,2,272.81
+ORD-00851,2024-06-11,South,Furniture,Consumer,4,384.42
+ORD-00298,2024-06-11,West,Furniture,Corporate,6,615.81
+ORD-00567,2024-06-12,North,Office Supplies,Small Business,1,10.35
+ORD-00509,2024-06-12,East,Electronics,Corporate,1,155.15
+ORD-00292,2024-06-13,East,Furniture,Small Business,2,205.72
+ORD-00645,2024-06-14,North,Furniture,Consumer,4,448.9
+ORD-00348,2024-06-15,South,Furniture,Consumer,4,392.39
+ORD-00723,2024-06-15,West,Office Supplies,Corporate,1,14.65
+ORD-00308,2024-06-15,South,Apparel,Small Business,2,44.32
+ORD-00761,2024-06-15,East,Electronics,Consumer,6,925.12
+ORD-00299,2024-06-16,East,Office Supplies,Consumer,2,26.49
+ORD-00149,2024-06-16,West,Furniture,Corporate,5,708.43
+ORD-00791,2024-06-17,South,Apparel,Small Business,4,90.26
+ORD-00839,2024-06-18,North,Office Supplies,Consumer,7,79.02
+ORD-00751,2024-06-19,North,Furniture,Small Business,2,273.48
+ORD-00059,2024-06-19,East,Electronics,Consumer,4,896.95
+ORD-00121,2024-06-20,South,Electronics,Small Business,3,699.92
+ORD-00341,2024-06-20,East,Electronics,Small Business,3,489.42
+ORD-00211,2024-06-21,East,Electronics,Small Business,3,626.36
+ORD-00453,2024-06-21,South,Electronics,Consumer,6,906.25
+ORD-00470,2024-06-21,North,Furniture,Small Business,5,743.65
+ORD-00081,2024-06-21,North,Apparel,Consumer,6,145.54
+ORD-00762,2024-06-22,South,Apparel,Corporate,1,21.38
+ORD-00692,2024-06-22,West,Apparel,Corporate,7,121.28
+ORD-00018,2024-06-22,West,Electronics,Small Business,1,196.35
+ORD-00618,2024-06-22,West,Office Supplies,Consumer,1,10.75
+ORD-00477,2024-06-23,North,Apparel,Corporate,2,47.28
+ORD-00031,2024-06-24,West,Electronics,Consumer,1,223.91
+ORD-00161,2024-06-25,South,Furniture,Consumer,5,762.99
+ORD-00353,2024-06-25,South,Furniture,Consumer,1,109.29
+ORD-00821,2024-06-25,North,Furniture,Consumer,3,420.09
+ORD-00442,2024-06-26,East,Furniture,Small Business,4,421.46
+ORD-00484,2024-06-26,South,Electronics,Corporate,5,760.39
+ORD-00644,2024-06-26,West,Furniture,Consumer,1,124.32
+ORD-00138,2024-06-26,East,Office Supplies,Small Business,4,51.45
+ORD-00660,2024-06-27,South,Apparel,Small Business,1,24.49
+ORD-00433,2024-06-28,South,Electronics,Small Business,4,693.63
+ORD-00530,2024-06-28,South,Furniture,Corporate,2,201.64
+ORD-00309,2024-06-29,South,Furniture,Consumer,5,617.89
+ORD-00856,2024-06-30,South,Office Supplies,Consumer,5,82.18
+ORD-00579,2024-07-01,West,Office Supplies,Small Business,2,29.4
+ORD-00202,2024-07-01,West,Office Supplies,Corporate,6,78.87
+ORD-00290,2024-07-02,West,Office Supplies,Corporate,3,49.98
+ORD-00257,2024-07-02,South,Electronics,Consumer,3,191.62
+ORD-00528,2024-07-02,South,Furniture,Small Business,3,383.79
+ORD-00364,2024-07-03,East,Electronics,Corporate,6,406.42
+ORD-00291,2024-07-03,East,Electronics,Corporate,2,141.22
+ORD-00829,2024-07-03,South,Apparel,Small Business,4,75.28
+ORD-00886,2024-07-03,South,Furniture,Corporate,7,684.33
+ORD-00133,2024-07-03,East,Electronics,Small Business,1,61.59
+ORD-00320,2024-07-03,North,Apparel,Corporate,5,120.77
+ORD-00835,2024-07-04,East,Furniture,Consumer,7,690.9
+ORD-00162,2024-07-05,East,Electronics,Consumer,1,68.71
+ORD-00769,2024-07-05,East,Apparel,Corporate,4,65.51
+ORD-00358,2024-07-05,North,Electronics,Corporate,5,286.49
+ORD-00516,2024-07-05,West,Electronics,Consumer,2,153.32
+ORD-00623,2024-07-06,South,Office Supplies,Consumer,5,50.89
+ORD-00169,2024-07-06,South,Office Supplies,Small Business,2,28.37
+ORD-00173,2024-07-07,North,Electronics,Consumer,1,75.57
+ORD-00522,2024-07-07,East,Office Supplies,Small Business,3,33.5
+ORD-00220,2024-07-07,East,Office Supplies,Consumer,2,21.69
+ORD-00609,2024-07-07,North,Furniture,Consumer,3,392.77
+ORD-00475,2024-07-07,East,Electronics,Consumer,4,223.41
+ORD-00700,2024-07-07,North,Electronics,Corporate,3,255.25
+ORD-00327,2024-07-09,West,Office Supplies,Corporate,1,11.42
+ORD-00411,2024-07-10,South,Furniture,Corporate,3,343.31
+ORD-00199,2024-07-10,North,Apparel,Small Business,4,91.62
+ORD-00592,2024-07-10,East,Office Supplies,Corporate,2,23.75
+ORD-00242,2024-07-10,South,Apparel,Corporate,7,127.84
+ORD-00612,2024-07-10,East,Office Supplies,Consumer,1,12.06
+ORD-00496,2024-07-11,West,Apparel,Consumer,7,129.93
+ORD-00334,2024-07-11,South,Furniture,Consumer,1,114.62
+ORD-00589,2024-07-11,South,Electronics,Consumer,3,194.32
+ORD-00449,2024-07-12,West,Electronics,Consumer,4,328.83
+ORD-00229,2024-07-12,West,Apparel,Corporate,5,92.14
+ORD-00270,2024-07-12,South,Electronics,Corporate,4,300.24
+ORD-00875,2024-07-13,West,Office Supplies,Corporate,2,26.83
+ORD-00657,2024-07-13,East,Apparel,Consumer,5,86.11
+ORD-00130,2024-07-13,East,Electronics,Corporate,4,353.58
+ORD-00639,2024-07-13,East,Office Supplies,Consumer,1,11.04
+ORD-00827,2024-07-13,West,Office Supplies,Consumer,1,16.11
+ORD-00251,2024-07-14,East,Office Supplies,Small Business,1,13.24
+ORD-00716,2024-07-14,East,Office Supplies,Consumer,4,41.48
+ORD-00312,2024-07-14,West,Office Supplies,Consumer,4,63.98
+ORD-00743,2024-07-15,North,Apparel,Small Business,2,42.27
+ORD-00226,2024-07-15,North,Electronics,Corporate,7,603.75
+ORD-00390,2024-07-16,West,Apparel,Small Business,2,39.95
+ORD-00365,2024-07-16,East,Electronics,Small Business,4,276.39
+ORD-00219,2024-07-16,East,Office Supplies,Small Business,6,63.8
+ORD-00674,2024-07-16,South,Apparel,Consumer,3,72.25
+ORD-00629,2024-07-17,South,Furniture,Consumer,1,153.91
+ORD-00816,2024-07-17,West,Furniture,Consumer,5,507.9
+ORD-00511,2024-07-17,South,Office Supplies,Corporate,6,74.83
+ORD-00435,2024-07-18,East,Furniture,Corporate,5,564.3
+ORD-00490,2024-07-18,East,Electronics,Corporate,4,315.95
+ORD-00060,2024-07-19,North,Electronics,Consumer,1,73.57
+ORD-00842,2024-07-19,East,Furniture,Corporate,1,130.68
+ORD-00607,2024-07-19,East,Apparel,Consumer,4,75.29
+ORD-00638,2024-07-20,East,Apparel,Corporate,7,112.86
+ORD-00367,2024-07-20,West,Apparel,Corporate,2,32.47
+ORD-00802,2024-07-20,West,Electronics,Consumer,1,57.34
+ORD-00792,2024-07-20,East,Furniture,Consumer,5,735.58
+ORD-00056,2024-07-20,West,Furniture,Corporate,6,674.61
+ORD-00620,2024-07-21,West,Apparel,Consumer,1,18.2
+ORD-00572,2024-07-21,West,Furniture,Corporate,7,679.19
+ORD-00555,2024-07-22,North,Apparel,Small Business,2,31.18
+ORD-00012,2024-07-24,North,Electronics,Consumer,4,353.51
+ORD-00717,2024-07-24,East,Apparel,Consumer,6,142.93
+ORD-00065,2024-07-24,South,Furniture,Consumer,1,116.7
+ORD-00013,2024-07-25,East,Furniture,Consumer,4,527.08
+ORD-00041,2024-07-25,South,Furniture,Consumer,6,756.04
+ORD-00418,2024-07-26,North,Electronics,Consumer,3,237.04
+ORD-00400,2024-07-27,West,Electronics,Consumer,1,64.92
+ORD-00752,2024-07-27,South,Office Supplies,Consumer,7,99.78
+ORD-00124,2024-07-28,North,Furniture,Consumer,6,597.59
+ORD-00249,2024-07-28,North,Apparel,Small Business,2,39.23
+ORD-00352,2024-07-29,West,Apparel,Consumer,1,17.4
+ORD-00016,2024-07-29,West,Electronics,Consumer,7,483.83
+ORD-00780,2024-07-29,East,Electronics,Small Business,2,118.06
+ORD-00749,2024-07-29,East,Furniture,Consumer,5,732.45
+ORD-00188,2024-07-29,East,Apparel,Corporate,3,54.83
+ORD-00820,2024-07-30,East,Office Supplies,Consumer,6,98.48
+ORD-00294,2024-07-30,North,Office Supplies,Consumer,1,14.95
+ORD-00301,2024-07-31,South,Electronics,Corporate,6,403.93
+ORD-00737,2024-07-31,South,Office Supplies,Consumer,4,63.68
+ORD-00526,2024-07-31,North,Apparel,Consumer,6,109.35
+ORD-00771,2024-08-01,South,Furniture,Consumer,6,769.62
+ORD-00376,2024-08-01,South,Apparel,Corporate,7,110.6
+ORD-00669,2024-08-01,East,Furniture,Consumer,5,719.35
+ORD-00558,2024-08-01,South,Electronics,Small Business,2,120.04
+ORD-00402,2024-08-02,South,Apparel,Corporate,2,40.16
+ORD-00463,2024-08-02,West,Apparel,Consumer,5,87.51
+ORD-00587,2024-08-02,South,Furniture,Corporate,2,236.82
+ORD-00867,2024-08-02,North,Furniture,Consumer,1,121.91
+ORD-00850,2024-08-03,West,Electronics,Small Business,7,487.14
+ORD-00155,2024-08-03,East,Electronics,Consumer,4,281.28
+ORD-00698,2024-08-03,South,Office Supplies,Small Business,2,24.02
+ORD-00588,2024-08-03,West,Furniture,Corporate,2,259.59
+ORD-00247,2024-08-03,South,Electronics,Corporate,3,224.28
+ORD-00154,2024-08-04,South,Electronics,Consumer,5,325.64
+ORD-00695,2024-08-04,East,Electronics,Consumer,4,318.37
+ORD-00798,2024-08-04,West,Apparel,Consumer,1,22.34
+ORD-00788,2024-08-05,East,Electronics,Consumer,1,68.17
+ORD-00887,2024-08-06,North,Apparel,Consumer,4,97.7
+ORD-00817,2024-08-06,South,Apparel,Consumer,5,114.58
+ORD-00374,2024-08-07,South,Furniture,Corporate,7,780.59
+ORD-00499,2024-08-07,East,Electronics,Consumer,2,145.92
+ORD-00355,2024-08-09,North,Electronics,Consumer,4,312.24
+ORD-00533,2024-08-09,East,Electronics,Corporate,3,210.01
+ORD-00781,2024-08-10,West,Furniture,Small Business,4,407.59
+ORD-00529,2024-08-10,West,Furniture,Consumer,4,514.32
+ORD-00058,2024-08-10,West,Furniture,Consumer,7,885.5
+ORD-00135,2024-08-11,South,Apparel,Corporate,3,58.9
+ORD-00347,2024-08-11,South,Electronics,Consumer,5,395.78
+ORD-00351,2024-08-11,South,Electronics,Small Business,1,90.28
+ORD-00033,2024-08-12,North,Electronics,Consumer,1,60.91
+ORD-00561,2024-08-12,South,Apparel,Small Business,6,124.41
+ORD-00662,2024-08-12,South,Furniture,Consumer,2,280.14
+ORD-00136,2024-08-13,West,Electronics,Corporate,3,221.04
+ORD-00740,2024-08-14,East,Office Supplies,Corporate,6,85.84
+ORD-00797,2024-08-14,North,Electronics,Small Business,1,63.01
+ORD-00810,2024-08-14,West,Electronics,Consumer,4,257.45
+ORD-00535,2024-08-16,East,Furniture,Small Business,2,248.32
+ORD-00697,2024-08-16,East,Electronics,Consumer,5,434.77
+ORD-00038,2024-08-16,West,Furniture,Consumer,2,234.29
+ORD-00044,2024-08-16,West,Furniture,Consumer,7,1018.29
+ORD-00072,2024-08-16,West,Furniture,Corporate,6,839.27
+ORD-00894,2024-08-17,West,Electronics,Corporate,7,526.18
+ORD-00687,2024-08-17,East,Furniture,Consumer,6,795.31
+ORD-00584,2024-08-18,East,Electronics,Consumer,4,302.87
+ORD-00845,2024-08-19,West,Apparel,Consumer,1,17.64
+ORD-00680,2024-08-19,North,Apparel,Consumer,4,78.34
+ORD-00139,2024-08-19,North,Office Supplies,Consumer,1,10.88
+ORD-00541,2024-08-19,West,Electronics,Corporate,4,331.23
+ORD-00447,2024-08-19,East,Office Supplies,Corporate,7,96.07
+ORD-00481,2024-08-19,West,Furniture,Consumer,3,410.0
+ORD-00796,2024-08-19,East,Electronics,Consumer,2,173.42
+ORD-00416,2024-08-19,North,Office Supplies,Corporate,4,51.05
+ORD-00265,2024-08-20,East,Apparel,Consumer,7,109.73
+ORD-00040,2024-08-20,North,Electronics,Corporate,6,433.05
+ORD-00399,2024-08-21,South,Furniture,Corporate,5,525.04
+ORD-00527,2024-08-22,East,Apparel,Consumer,3,60.18
+ORD-00590,2024-08-22,North,Electronics,Small Business,6,463.07
+ORD-00377,2024-08-22,South,Furniture,Consumer,3,313.74
+ORD-00764,2024-08-22,East,Furniture,Consumer,6,780.11
+ORD-00446,2024-08-22,East,Office Supplies,Consumer,7,102.62
+ORD-00730,2024-08-23,East,Furniture,Corporate,2,215.63
+ORD-00014,2024-08-23,North,Furniture,Consumer,2,245.78
+ORD-00540,2024-08-23,West,Electronics,Consumer,3,267.51
+ORD-00421,2024-08-24,North,Office Supplies,Corporate,1,15.67
+ORD-00182,2024-08-24,North,Electronics,Small Business,3,202.91
+ORD-00863,2024-08-24,East,Office Supplies,Consumer,5,63.4
+ORD-00266,2024-08-24,South,Furniture,Small Business,7,1044.77
+ORD-00889,2024-08-25,South,Electronics,Consumer,2,166.84
+ORD-00119,2024-08-25,North,Apparel,Consumer,6,104.94
+ORD-00122,2024-08-25,West,Apparel,Consumer,1,18.82
+ORD-00230,2024-08-25,South,Electronics,Small Business,1,76.67
+ORD-00214,2024-08-26,North,Electronics,Corporate,2,134.64
+ORD-00469,2024-08-26,South,Electronics,Small Business,4,319.6
+ORD-00569,2024-08-27,South,Electronics,Corporate,7,419.52
+ORD-00543,2024-08-27,West,Furniture,Corporate,4,406.37
+ORD-00339,2024-08-28,South,Electronics,Consumer,6,472.04
+ORD-00227,2024-08-28,South,Office Supplies,Consumer,1,11.13
+ORD-00415,2024-08-28,North,Electronics,Consumer,1,90.35
+ORD-00288,2024-08-30,South,Apparel,Consumer,6,140.66
+ORD-00156,2024-08-30,North,Apparel,Consumer,3,68.4
+ORD-00841,2024-08-30,North,Apparel,Corporate,1,18.03
+ORD-00023,2024-08-31,North,Furniture,Consumer,5,697.31
+ORD-00190,2024-08-31,East,Electronics,Consumer,7,428.16
+ORD-00786,2024-08-31,West,Electronics,Consumer,2,183.16
+ORD-00500,2024-09-01,North,Office Supplies,Corporate,7,75.4
+ORD-00832,2024-09-01,West,Office Supplies,Consumer,6,77.21
+ORD-00248,2024-09-01,East,Apparel,Corporate,3,48.37
+ORD-00036,2024-09-02,South,Office Supplies,Corporate,7,102.84
+ORD-00438,2024-09-02,North,Office Supplies,Small Business,1,12.27
+ORD-00297,2024-09-02,North,Apparel,Consumer,5,109.65
+ORD-00150,2024-09-02,North,Furniture,Consumer,4,441.94
+ORD-00721,2024-09-02,North,Furniture,Consumer,2,200.35
+ORD-00322,2024-09-03,East,Furniture,Small Business,6,575.97
+ORD-00403,2024-09-03,South,Electronics,Corporate,6,376.67
+ORD-00043,2024-09-04,West,Electronics,Small Business,3,270.87
+ORD-00854,2024-09-04,West,Apparel,Consumer,5,85.67
+ORD-00067,2024-09-04,North,Electronics,Consumer,1,57.64
+ORD-00168,2024-09-05,East,Apparel,Consumer,4,80.48
+ORD-00688,2024-09-05,East,Electronics,Small Business,4,251.51
+ORD-00378,2024-09-06,West,Office Supplies,Corporate,1,10.76
+ORD-00436,2024-09-06,East,Electronics,Consumer,7,472.24
+ORD-00742,2024-09-07,West,Electronics,Consumer,3,241.69
+ORD-00152,2024-09-07,North,Office Supplies,Consumer,7,89.36
+ORD-00800,2024-09-08,West,Electronics,Consumer,7,601.34
+ORD-00482,2024-09-08,North,Office Supplies,Consumer,1,14.78
+ORD-00391,2024-09-09,North,Furniture,Consumer,2,302.25
+ORD-00025,2024-09-09,South,Electronics,Small Business,3,238.13
+ORD-00101,2024-09-09,West,Apparel,Corporate,5,100.65
+ORD-00359,2024-09-09,East,Furniture,Consumer,1,123.44
+ORD-00027,2024-09-10,North,Office Supplies,Consumer,2,22.36
+ORD-00011,2024-09-10,South,Furniture,Corporate,4,514.01
+ORD-00814,2024-09-11,West,Office Supplies,Consumer,6,86.43
+ORD-00128,2024-09-11,West,Apparel,Consumer,7,111.3
+ORD-00731,2024-09-11,West,Apparel,Consumer,4,78.49
+ORD-00092,2024-09-12,East,Apparel,Consumer,1,16.89
+ORD-00642,2024-09-12,West,Office Supplies,Corporate,7,70.46
+ORD-00565,2024-09-12,East,Electronics,Small Business,7,614.05
+ORD-00866,2024-09-12,North,Electronics,Corporate,2,159.83
+ORD-00437,2024-09-13,South,Electronics,Consumer,3,214.31
+ORD-00090,2024-09-13,North,Apparel,Corporate,1,20.21
+ORD-00395,2024-09-15,West,Electronics,Consumer,2,147.87
+ORD-00187,2024-09-15,South,Electronics,Consumer,3,206.39
+ORD-00672,2024-09-16,West,Furniture,Small Business,1,128.93
+ORD-00744,2024-09-16,East,Furniture,Consumer,4,440.11
+ORD-00144,2024-09-16,North,Electronics,Small Business,7,427.12
+ORD-00406,2024-09-16,West,Electronics,Consumer,1,83.6
+ORD-00774,2024-09-17,West,Furniture,Corporate,4,573.99
+ORD-00862,2024-09-17,South,Electronics,Corporate,3,179.0
+ORD-00594,2024-09-18,West,Apparel,Corporate,3,47.07
+ORD-00004,2024-09-18,South,Office Supplies,Consumer,4,49.65
+ORD-00405,2024-09-19,North,Furniture,Consumer,6,944.78
+ORD-00120,2024-09-19,West,Apparel,Consumer,1,16.38
+ORD-00417,2024-09-19,West,Apparel,Consumer,7,161.59
+ORD-00398,2024-09-20,North,Furniture,Corporate,2,226.39
+ORD-00892,2024-09-20,East,Furniture,Consumer,5,654.92
+ORD-00140,2024-09-21,South,Furniture,Corporate,7,1008.83
+ORD-00727,2024-09-21,South,Apparel,Corporate,3,47.76
+ORD-00080,2024-09-22,East,Electronics,Consumer,7,447.67
+ORD-00131,2024-09-23,East,Electronics,Small Business,1,85.33
+ORD-00203,2024-09-23,West,Apparel,Consumer,4,75.64
+ORD-00178,2024-09-23,South,Apparel,Small Business,3,61.04
+ORD-00087,2024-09-23,East,Furniture,Small Business,5,502.0
+ORD-00648,2024-09-23,West,Electronics,Small Business,4,359.63
+ORD-00233,2024-09-23,South,Furniture,Consumer,6,606.67
+ORD-00134,2024-09-24,West,Electronics,Consumer,6,462.91
+ORD-00510,2024-09-24,North,Apparel,Small Business,2,31.73
+ORD-00024,2024-09-25,South,Apparel,Consumer,2,31.9
+ORD-00808,2024-09-25,West,Furniture,Corporate,6,578.46
+ORD-00658,2024-09-25,North,Office Supplies,Consumer,2,23.55
+ORD-00141,2024-09-25,East,Electronics,Consumer,4,313.81
+ORD-00075,2024-09-26,West,Electronics,Consumer,2,115.48
+ORD-00015,2024-09-26,East,Furniture,Consumer,7,1006.52
+ORD-00725,2024-09-26,North,Electronics,Small Business,3,192.9
+ORD-00724,2024-09-26,West,Furniture,Consumer,2,288.91
+ORD-00428,2024-09-26,West,Apparel,Consumer,3,46.47
+ORD-00034,2024-09-26,West,Electronics,Corporate,2,178.98
+ORD-00191,2024-09-27,North,Furniture,Corporate,7,1051.58
+ORD-00568,2024-09-27,South,Furniture,Small Business,6,737.96
+ORD-00855,2024-09-27,West,Office Supplies,Consumer,4,56.57
+ORD-00879,2024-09-27,South,Electronics,Small Business,3,227.04
+ORD-00492,2024-09-28,West,Apparel,Small Business,3,54.22
+ORD-00029,2024-09-29,North,Electronics,Consumer,2,116.22
+ORD-00578,2024-09-29,West,Apparel,Corporate,4,64.6
+ORD-00545,2024-09-29,West,Apparel,Consumer,2,40.83
+ORD-00640,2024-09-29,East,Office Supplies,Corporate,2,31.19
+ORD-00564,2024-09-30,West,Furniture,Consumer,5,761.39
+ORD-00507,2024-09-30,South,Office Supplies,Consumer,2,28.56
+ORD-00132,2024-10-01,West,Office Supplies,Consumer,1,15.08
+ORD-00606,2024-10-01,West,Furniture,Corporate,4,504.97
+ORD-00506,2024-10-01,East,Electronics,Consumer,2,178.01
+ORD-00340,2024-10-01,South,Office Supplies,Consumer,6,63.15
+ORD-00104,2024-10-01,West,Electronics,Corporate,5,361.47
+ORD-00142,2024-10-02,East,Electronics,Corporate,4,343.83
+ORD-00627,2024-10-03,South,Furniture,Corporate,6,902.85
+ORD-00212,2024-10-03,North,Apparel,Consumer,6,113.33
+ORD-00458,2024-10-03,East,Electronics,Consumer,5,321.04
+ORD-00570,2024-10-03,North,Furniture,Consumer,3,291.3
+ORD-00465,2024-10-04,West,Apparel,Corporate,2,43.0
+ORD-00713,2024-10-04,South,Furniture,Corporate,4,583.74
+ORD-00844,2024-10-04,North,Apparel,Consumer,4,74.59
+ORD-00872,2024-10-04,East,Office Supplies,Consumer,5,59.84
+ORD-00315,2024-10-05,East,Furniture,Corporate,4,476.89
+ORD-00037,2024-10-05,West,Electronics,Corporate,4,312.48
+ORD-00519,2024-10-05,West,Office Supplies,Corporate,4,65.09
+ORD-00707,2024-10-06,South,Furniture,Small Business,6,930.33
+ORD-00699,2024-10-06,East,Furniture,Consumer,2,203.12
+ORD-00833,2024-10-06,West,Office Supplies,Consumer,7,72.7
+ORD-00423,2024-10-07,North,Furniture,Consumer,6,901.83
+ORD-00746,2024-10-07,East,Office Supplies,Consumer,4,47.61
+ORD-00221,2024-10-08,South,Furniture,Corporate,6,611.02
+ORD-00215,2024-10-08,West,Apparel,Consumer,7,128.12
+ORD-00323,2024-10-09,East,Electronics,Small Business,2,166.51
+ORD-00804,2024-10-09,North,Furniture,Corporate,5,597.61
+ORD-00534,2024-10-10,East,Electronics,Corporate,7,543.7
+ORD-00900,2024-10-11,North,Electronics,Corporate,4,270.23
+ORD-00343,2024-10-12,West,Apparel,Consumer,7,137.75
+ORD-00532,2024-10-12,North,Furniture,Corporate,5,727.33
+ORD-00295,2024-10-12,South,Furniture,Corporate,7,971.02
+ORD-00017,2024-10-13,North,Furniture,Consumer,5,617.46
+ORD-00654,2024-10-13,South,Office Supplies,Consumer,6,66.37
+ORD-00193,2024-10-13,South,Furniture,Corporate,5,730.47
+ORD-00859,2024-10-14,North,Apparel,Consumer,3,48.12
+ORD-00577,2024-10-14,South,Furniture,Small Business,5,551.67
+ORD-00046,2024-10-14,East,Electronics,Small Business,3,187.27
+ORD-00073,2024-10-14,North,Electronics,Corporate,3,254.47
+ORD-00665,2024-10-14,East,Electronics,Consumer,1,71.49
+ORD-00580,2024-10-15,East,Furniture,Consumer,3,354.94
+ORD-00246,2024-10-15,South,Furniture,Consumer,6,573.85
+ORD-00250,2024-10-15,West,Office Supplies,Corporate,4,47.02
+ORD-00452,2024-10-16,South,Electronics,Corporate,6,378.79
+ORD-00593,2024-10-18,North,Apparel,Corporate,6,117.81
+ORD-00289,2024-10-19,South,Electronics,Consumer,6,485.52
+ORD-00362,2024-10-19,North,Electronics,Consumer,6,442.61
+ORD-00198,2024-10-20,East,Office Supplies,Small Business,3,32.64
+ORD-00389,2024-10-20,South,Electronics,Corporate,6,332.68
+ORD-00021,2024-10-21,East,Electronics,Consumer,6,376.07
+ORD-00147,2024-10-22,South,Furniture,Consumer,7,1052.86
+ORD-00113,2024-10-22,South,Office Supplies,Consumer,2,21.78
+ORD-00255,2024-10-23,North,Furniture,Consumer,2,192.59
+ORD-00679,2024-10-23,South,Electronics,Consumer,3,251.24
+ORD-00739,2024-10-24,North,Apparel,Small Business,2,37.51
+ORD-00321,2024-10-24,South,Furniture,Corporate,7,771.01
+ORD-00632,2024-10-24,West,Office Supplies,Small Business,7,80.2
+ORD-00554,2024-10-24,West,Office Supplies,Consumer,5,78.48
+ORD-00379,2024-10-24,West,Apparel,Consumer,7,163.28
+ORD-00273,2024-10-25,East,Furniture,Small Business,7,1020.44
+ORD-00625,2024-10-25,West,Furniture,Corporate,6,651.37
+ORD-00559,2024-10-28,West,Office Supplies,Small Business,4,63.35
+ORD-00051,2024-10-28,North,Apparel,Corporate,2,39.4
+ORD-00055,2024-10-28,East,Apparel,Consumer,1,19.08
+ORD-00057,2024-10-29,North,Furniture,Corporate,4,440.39
+ORD-00858,2024-10-29,South,Electronics,Consumer,2,132.78
+ORD-00486,2024-11-01,North,Apparel,Consumer,1,18.39
+ORD-00409,2024-11-01,East,Electronics,Small Business,1,75.76
+ORD-00678,2024-11-01,North,Office Supplies,Small Business,1,11.82
+ORD-00236,2024-11-01,South,Apparel,Corporate,4,90.95
+ORD-00684,2024-11-03,West,Furniture,Consumer,2,291.52
+ORD-00165,2024-11-04,North,Office Supplies,Consumer,5,70.72
+ORD-00426,2024-11-04,East,Electronics,Corporate,1,62.1
+ORD-00512,2024-11-04,East,Electronics,Consumer,5,370.68
+ORD-00489,2024-11-04,West,Electronics,Consumer,2,174.81
+ORD-00837,2024-11-04,South,Apparel,Corporate,5,104.55
+ORD-00562,2024-11-04,West,Apparel,Small Business,6,140.8
+ORD-00045,2024-11-04,South,Furniture,Corporate,5,511.58
+ORD-00408,2024-11-05,North,Office Supplies,Consumer,6,89.89
+ORD-00718,2024-11-05,West,Furniture,Consumer,5,618.98
+ORD-00575,2024-11-05,West,Furniture,Corporate,3,465.95
+ORD-00074,2024-11-06,East,Electronics,Consumer,1,62.62
+ORD-00597,2024-11-06,West,Furniture,Consumer,5,785.07
+ORD-00344,2024-11-06,North,Office Supplies,Consumer,4,50.71
+ORD-00591,2024-11-06,East,Furniture,Corporate,2,261.42
+ORD-00244,2024-11-06,North,Apparel,Consumer,7,108.01
+ORD-00445,2024-11-07,West,Apparel,Corporate,2,30.44
+ORD-00655,2024-11-07,North,Office Supplies,Corporate,5,83.28
+ORD-00675,2024-11-07,North,Electronics,Consumer,6,426.68
+ORD-00895,2024-11-07,North,Furniture,Consumer,2,307.3
+ORD-00729,2024-11-07,East,Office Supplies,Consumer,3,35.18
+ORD-00622,2024-11-07,North,Electronics,Consumer,4,303.03
+ORD-00047,2024-11-08,West,Apparel,Corporate,1,23.11
+ORD-00083,2024-11-08,South,Apparel,Small Business,6,120.38
+ORD-00503,2024-11-09,North,Office Supplies,Corporate,7,108.86
+ORD-00603,2024-11-09,South,Furniture,Corporate,2,248.25
+ORD-00192,2024-11-09,South,Office Supplies,Consumer,4,56.19
+ORD-00153,2024-11-10,West,Apparel,Consumer,1,16.71
+ORD-00551,2024-11-10,North,Office Supplies,Consumer,6,92.24
+ORD-00109,2024-11-11,East,Electronics,Small Business,7,411.15
+ORD-00419,2024-11-11,East,Furniture,Consumer,7,680.58
+ORD-00307,2024-11-11,South,Office Supplies,Consumer,1,12.65
+ORD-00163,2024-11-12,East,Furniture,Corporate,2,205.11
+ORD-00279,2024-11-12,North,Office Supplies,Small Business,2,32.02
+ORD-00005,2024-11-13,West,Electronics,Corporate,5,446.78
+ORD-00175,2024-11-13,North,Office Supplies,Small Business,2,28.27
+ORD-00779,2024-11-13,North,Electronics,Consumer,4,281.97
+ORD-00185,2024-11-14,South,Apparel,Corporate,5,120.73
+ORD-00287,2024-11-14,North,Apparel,Consumer,1,16.03
+ORD-00068,2024-11-14,North,Furniture,Corporate,6,651.55
+ORD-00237,2024-11-15,East,Apparel,Consumer,3,73.34
+ORD-00324,2024-11-15,East,Office Supplies,Corporate,3,41.04
+ORD-00313,2024-11-15,West,Office Supplies,Consumer,6,73.88
+ORD-00099,2024-11-15,South,Electronics,Consumer,4,234.72
+ORD-00772,2024-11-15,North,Office Supplies,Corporate,2,29.96
+ORD-00179,2024-11-16,North,Furniture,Corporate,2,271.29
+ORD-00085,2024-11-16,South,Electronics,Small Business,7,404.22
+ORD-00560,2024-11-16,South,Office Supplies,Small Business,4,41.47
+ORD-00063,2024-11-16,North,Electronics,Corporate,4,223.69
+ORD-00643,2024-11-17,West,Apparel,Consumer,4,93.54
+ORD-00488,2024-11-17,East,Office Supplies,Small Business,1,15.41
+ORD-00064,2024-11-17,West,Furniture,Corporate,1,128.47
+ORD-00388,2024-11-18,East,Apparel,Consumer,1,20.81
+ORD-00782,2024-11-19,South,Electronics,Consumer,4,345.65
+ORD-00773,2024-11-19,West,Electronics,Consumer,3,218.33
+ORD-00768,2024-11-19,West,Furniture,Corporate,3,332.36
+ORD-00517,2024-11-19,East,Electronics,Corporate,6,477.74
+ORD-00028,2024-11-20,West,Electronics,Consumer,2,142.49
+ORD-00336,2024-11-20,North,Furniture,Small Business,1,126.87
+ORD-00393,2024-11-20,West,Office Supplies,Consumer,6,92.36
+ORD-00843,2024-11-20,East,Furniture,Corporate,2,191.31
+ORD-00714,2024-11-21,West,Electronics,Consumer,7,537.64
+ORD-00222,2024-11-21,West,Office Supplies,Small Business,2,28.77
+ORD-00001,2024-11-22,South,Furniture,Corporate,5,525.02
+ORD-00759,2024-11-22,East,Office Supplies,Consumer,4,61.43
+ORD-00207,2024-11-23,East,Electronics,Consumer,1,55.33
+ORD-00434,2024-11-23,East,Apparel,Corporate,7,124.08
+ORD-00880,2024-11-23,West,Office Supplies,Corporate,6,84.18
+ORD-00401,2024-11-23,South,Office Supplies,Small Business,6,98.47
+ORD-00283,2024-11-24,North,Electronics,Small Business,1,72.26
+ORD-00286,2024-11-27,East,Apparel,Corporate,6,110.78
+ORD-00026,2024-11-27,North,Apparel,Consumer,5,113.36
+ORD-00404,2024-11-28,North,Apparel,Consumer,6,133.66
+ORD-00704,2024-11-30,West,Furniture,Consumer,6,832.68
+ORD-00303,2024-11-30,West,Office Supplies,Consumer,4,49.3
+ORD-00293,2024-11-30,West,Office Supplies,Corporate,1,12.98
+ORD-00050,2024-12-02,West,Apparel,Consumer,2,41.81
+ORD-00158,2024-12-02,North,Electronics,Corporate,2,166.81
+ORD-00661,2024-12-03,South,Apparel,Corporate,3,57.14
+ORD-00689,2024-12-03,West,Electronics,Corporate,2,179.77
+ORD-00799,2024-12-04,South,Electronics,Corporate,2,118.88
+ORD-00884,2024-12-05,North,Office Supplies,Corporate,7,80.45
+ORD-00069,2024-12-05,East,Furniture,Small Business,6,937.23
+ORD-00145,2024-12-05,West,Furniture,Consumer,1,108.3
+ORD-00460,2024-12-05,West,Electronics,Consumer,5,446.41
+ORD-00357,2024-12-05,East,Office Supplies,Small Business,2,23.96
+ORD-00757,2024-12-06,North,Electronics,Small Business,2,110.4
+ORD-00118,2024-12-06,East,Office Supplies,Consumer,3,48.3
+ORD-00394,2024-12-07,South,Electronics,Small Business,7,507.96
+ORD-00754,2024-12-07,West,Electronics,Corporate,5,342.85
+ORD-00478,2024-12-08,North,Electronics,Corporate,6,500.66
+ORD-00537,2024-12-08,North,Apparel,Corporate,7,159.57
+ORD-00114,2024-12-09,East,Furniture,Small Business,3,302.87
+ORD-00116,2024-12-09,East,Office Supplies,Consumer,5,54.8
+ORD-00549,2024-12-09,East,Office Supplies,Consumer,1,10.98
+ORD-00883,2024-12-09,South,Apparel,Consumer,5,92.89
+ORD-00508,2024-12-10,North,Office Supplies,Corporate,3,41.58
+ORD-00225,2024-12-11,West,Apparel,Consumer,2,46.91
+ORD-00316,2024-12-11,South,Electronics,Consumer,7,532.38
+ORD-00456,2024-12-11,East,Apparel,Consumer,6,124.33
+ORD-00030,2024-12-12,West,Furniture,Consumer,1,111.48
+ORD-00681,2024-12-12,East,Furniture,Consumer,3,294.5
+ORD-00682,2024-12-12,North,Electronics,Corporate,5,339.0
+ORD-00183,2024-12-12,North,Apparel,Corporate,2,33.9
+ORD-00345,2024-12-13,South,Office Supplies,Small Business,1,11.49
+ORD-00189,2024-12-13,North,Furniture,Consumer,2,198.49
+ORD-00263,2024-12-14,East,Electronics,Corporate,5,362.79
+ORD-00807,2024-12-14,South,Office Supplies,Corporate,2,25.31
+ORD-00369,2024-12-14,West,Electronics,Small Business,2,110.38
+ORD-00745,2024-12-15,South,Office Supplies,Corporate,2,28.77
+ORD-00009,2024-12-16,East,Furniture,Corporate,5,519.52
+ORD-00653,2024-12-16,South,Office Supplies,Consumer,3,35.76
+ORD-00127,2024-12-16,East,Electronics,Small Business,3,256.03
+ORD-00396,2024-12-17,South,Furniture,Small Business,7,829.31
+ORD-00177,2024-12-17,East,Electronics,Consumer,3,236.04
+ORD-00431,2024-12-17,South,Electronics,Corporate,5,296.83
+ORD-00461,2024-12-18,East,Office Supplies,Corporate,1,15.23
+ORD-00387,2024-12-18,North,Furniture,Consumer,5,758.66
+ORD-00329,2024-12-18,South,Office Supplies,Corporate,7,107.16
+ORD-00834,2024-12-19,North,Apparel,Small Business,5,75.33
+ORD-00728,2024-12-19,East,Apparel,Consumer,6,113.25
+ORD-00010,2024-12-19,South,Furniture,Corporate,4,618.29
+ORD-00384,2024-12-20,East,Electronics,Corporate,5,327.47
+ORD-00573,2024-12-20,East,Electronics,Consumer,3,199.15
+ORD-00440,2024-12-21,East,Electronics,Consumer,1,71.67
+ORD-00626,2024-12-21,West,Apparel,Consumer,4,64.22
+ORD-00650,2024-12-22,South,Electronics,Corporate,4,342.42
+ORD-00305,2024-12-22,West,Office Supplies,Consumer,2,32.31
+ORD-00338,2024-12-22,East,Office Supplies,Small Business,1,11.28
+ORD-00605,2024-12-23,East,Apparel,Small Business,6,101.98
+ORD-00857,2024-12-23,West,Apparel,Small Business,2,36.85
+ORD-00599,2024-12-23,East,Apparel,Corporate,1,19.24
+ORD-00386,2024-12-24,South,Office Supplies,Small Business,2,22.42
+ORD-00472,2024-12-24,North,Office Supplies,Small Business,6,83.04
+ORD-00846,2024-12-24,West,Furniture,Small Business,7,717.17
+ORD-00240,2024-12-24,East,Furniture,Consumer,1,156.0
+ORD-00466,2024-12-24,North,Apparel,Consumer,2,34.48
+ORD-00793,2024-12-24,South,Electronics,Corporate,3,243.35
+ORD-00186,2024-12-24,East,Apparel,Corporate,5,103.9
+ORD-00683,2024-12-25,South,Office Supplies,Consumer,7,83.89
+ORD-00281,2024-12-25,North,Furniture,Small Business,2,210.39
+ORD-00272,2024-12-25,East,Furniture,Consumer,5,544.49
+ORD-00206,2024-12-26,North,Apparel,Small Business,7,132.29
+ORD-00881,2024-12-27,East,Apparel,Consumer,7,154.24
+ORD-00876,2024-12-27,North,Electronics,Consumer,3,178.37
+ORD-00652,2024-12-27,North,Electronics,Small Business,6,530.15
+ORD-00264,2024-12-27,South,Apparel,Consumer,4,65.62
+ORD-00544,2024-12-28,North,Electronics,Small Business,3,248.65
+ORD-00370,2024-12-28,North,Office Supplies,Consumer,4,52.15
+ORD-00302,2024-12-29,West,Electronics,Consumer,4,364.62
+ORD-00209,2024-12-29,East,Furniture,Consumer,1,151.23
+ORD-00326,2024-12-29,South,Electronics,Consumer,4,308.91
+ORD-00223,2024-12-30,East,Office Supplies,Consumer,3,48.62
+ORD-00502,2024-12-30,East,Electronics,Consumer,7,623.43
+ORD-00200,2024-12-30,East,Apparel,Corporate,5,122.23
