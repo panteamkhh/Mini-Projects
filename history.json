@@ -1,0 +1,20 @@
+[
+  {
+    "num1": 86.0,
+    "num2": 2.0,
+    "operation": "Add",
+    "result": 88.0
+  },
+  {
+    "num1": 86.0,
+    "num2": 2.0,
+    "operation": "Multiply",
+    "result": 172.0
+  },
+  {
+    "num1": 86.0,
+    "num2": 2.0,
+    "operation": "Divide",
+    "result": 43.0
+  }
+]
