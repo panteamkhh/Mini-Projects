@@ -103,3 +103,9 @@ cd core-python/01-guess-number-game   # or any other day with tests
 pytest
 ```
 
+To run every project's tests in one go from the repo root:
+
+```bash
+python run_tests.py
+```
+

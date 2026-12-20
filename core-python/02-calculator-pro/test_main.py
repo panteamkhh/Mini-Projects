@@ -8,7 +8,7 @@ by automated tests in this file.
 
 import pytest
 
-from main import Calculator
+from oop_version import Calculator
 
 
 class TestCalculatorAdd:

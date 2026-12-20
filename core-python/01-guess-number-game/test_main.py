@@ -1,6 +1,6 @@
 """Basic unit tests for the GuessNumberGame class."""
 
-from main import GuessNumberGame
+from oop_version import GuessNumberGame
 
 
 def test_give_hint_correct():
